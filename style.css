@@ -1,0 +1,439 @@
+@font-face {
+    font-family: "Roboto";
+    src: url("font/Roboto-Regular.ttf");
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Roboto;
+}
+
+.header {
+    max-width: 1440px;
+    width: 100%;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    justify-content: space-between  ;
+    background: rgba(255, 255, 255, 1);
+    margin: 0 auto;
+}
+
+.header__logo {
+    width: 140px;
+    height: 22px;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 5;
+}
+
+.header__nav {
+    max-width: 674px;
+    width: 100%;
+    height: 24px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 60;
+}
+
+.header__link {
+    color: rgba(76, 88, 102, 1);
+    font-family: Roboto;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: left;
+    text-decoration: none;
+}
+
+.line {
+    width: 100%;
+    height: 1px;
+    background: rgba(221, 221, 221, 1);
+}
+
+.hero {
+    /* hero */
+    max-width: 1440px;
+    width: 100%;
+    height: 620px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+    gap: 125px;
+}
+
+.hero__info {
+    /* Frame 135 */
+    max-width: 445px;
+    width: 100%;
+    height: 361px;
+    align-items: start;
+}
+
+.hero__h1 {
+    color: rgba(76, 88, 102, 1);
+    font-family: Roboto;
+    font-size: 60px;
+    font-weight: 400;
+    line-height: 70px;
+    letter-spacing: 0%;
+    text-align: left;
+    margin-top: auto;
+    margin-bottom: 9px;
+}
+
+.hero__p {
+    color: rgba(133, 133, 155, 1);
+    font-family: Roboto;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 21px;
+    letter-spacing: 0%;
+    text-align: left;
+    margin-top: auto;
+    margin-bottom: 30px;
+}
+
+.hero__button {
+    padding: 20px 50px 20px 50px;
+    box-sizing: border-box;
+    border: 1px solid rgba(120, 117, 254, 1);
+    margin-top: auto;
+    margin-bottom: auto;
+}
+
+.hero__image {
+    max-width: 540px;
+    width: 100%;
+    height: 560px;
+    object-fit: cover;
+    object-position: top;
+    margin-top: 60px;
+}
+
+.paper {
+    width: 100%;
+    height: 793px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0 auto;
+    padding-top: 90px;
+    padding-left: 0px;
+    background: rgba(235, 235, 235, 1);
+}
+
+.paper__gallery {
+    max-width: 1440px;
+    width: 100%;
+    height: 118px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 91px;
+
+}
+
+.paper__v {
+    /* Frame 213 */
+    width: 350px;
+    height: 118px;
+    display: flex;
+    flex-direction: row;
+    gap:30px;
+    border-top: rgba(192, 192, 192, 1) solid 1px;
+    padding-top: 19px;
+}
+
+.paper__img {
+    width: 160px;
+    height: 118px;
+}
+
+.paper__h3 {
+    width: 26px;
+    height: 27px;
+    color: rgba(102, 102, 102, 1);
+    font-family: Roboto;
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 21px;
+    letter-spacing: 0%;
+    text-align: left;
+}
+
+.paper__p {
+    width: 160px;
+    height: 54px;
+    color: rgba(133, 133, 155, 1);
+    font-family: Roboto;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 21px;
+    letter-spacing: 0%;
+    text-align: left;
+}
+
+.paper__main {
+    /* Frame 215 */
+    max-width: 1440px;
+    width: 100%;
+    height: 564px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.paper__text {
+    width: 350px;
+    height: 445px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.paper__h2 {
+    width: 350px;
+    height: auto;
+    color: rgba(102, 102, 102, 1);
+    font-family: Roboto;
+    font-size: 40px;
+    font-weight: 400;
+    line-height: 47px;
+    letter-spacing: 0%;
+    text-align: left;
+    margin: 0px;
+}
+
+.paper__p-main {
+    width: 350px;
+    max-height: 351px;
+    color: rgba(133, 133, 155, 1);
+    font-family: Roboto;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 21px;
+    letter-spacing: 0%;
+    text-align: left;
+    margin: 0px;
+}
+
+.catalog {
+    max-width: 1440px;
+    width: 100%;
+    height: 645px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    margin: 0 auto;
+}
+
+.catalog__card {
+    width: 255px;
+    height: 465px;
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    padding: 0;
+    gap: 20px;
+}
+
+.catalog__container {
+    width: 255px;
+    height: 180px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin: 0;
+    padding: 0;
+}
+
+.catalog__more {
+    color: rgba(120, 117, 254, 1);
+    font-size: 20px;
+    text-decoration: none;
+    margin: 0;
+    padding: 0;
+}
+
+.catalog__name {
+    width: 255px;
+    height: 35px;
+    font-size: 30px;
+    font-weight: 400;
+    color: rgba(102, 102, 102, 1);
+    margin: 0;
+    padding: 0;
+}
+
+.catalog__edition {
+    width: 255px;
+    height: 16px;
+    font-size: 14px;
+    font-weight: 400;
+    color: rgba(181, 181, 189, 1);
+    margin: 0;
+    padding: 0;
+}
+
+.catalog__description {
+    width: 255px;
+    height: 155px;
+    font-size: 18px;
+    font-weight: 400;
+    color: rgba(133, 133, 155, 1);
+    margin: 0;
+    padding: 0;
+}
+
+.catalog__more-p {
+    margin: 0;
+    padding: 0;
+}
+
+.catalog__image {
+    width: 255px;
+    height: 180px;
+    object-fit: cover;
+    object-position: top;
+}
+
+.catalog__arrow {
+    padding-left: 5px;
+}
+
+.companies {
+    background: rgba(235, 235, 235, 1);
+    width: 100%;
+    height: 315px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+    gap: 30px;
+}
+
+.sketchbook {
+    max-width: 1440px;
+    width: 100%;
+    height: 500px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+    gap: 30px;
+}
+
+.sketchbook__container {
+    width: 350px;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    padding: 0;
+}
+
+.sketchbook__description {
+    width: 350px;
+    height: 130px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin: 0;
+    padding: 0;
+}
+
+.sketchbook__name {
+    width: 299px;
+    height: 40px;
+    color: rgba(102, 102, 102, 1);
+    font-family: Roboto;
+    font-size: 40px;
+    font-weight: 400;
+    line-height: 47px;
+    letter-spacing: 0%;
+    text-align: left;
+    padding: 0;
+    margin: 0;
+}
+
+.sketchbook__info {
+    width: 350px;
+    height: 124px;
+    color: rgba(133, 133, 155, 1);
+    font-family: Roboto;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 21px;
+    letter-spacing: 0%;
+    text-align: left;
+    padding: 0;
+    margin: 0;
+}
+
+.sketchbook__btn {
+    width: 255px;
+    height: 70px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 6;
+    padding: 20px 50px 20px 50px;
+    background-color: white;
+    box-sizing: border-box;
+    border: 1px solid rgba(120, 117, 254, 1);
+    padding: 0;
+    margin: 0;
+}
+
+.footer {
+    width: 100%;
+    height: 101px;
+}
+
+.footer__rectangle {
+    max-width: 100%;
+    height: 80px;
+    background: rgba(76, 88, 102, 1);
+
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0px 162px;
+}
+
+.footer__simple {
+    /* Simple ® 2021 */
+    width: 100%;
+    height: 15px;
+    display: flex;
+    flex-direction: column;
+    font-family: Roboto;
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-transform: uppercase;
+    align-items: center;
+    justify-content: space-around;
+}
